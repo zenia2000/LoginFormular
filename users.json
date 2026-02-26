@@ -1,0 +1,14 @@
+{
+  "user1": {
+    "email": "user@example.com",
+    "password": "password123"
+  },
+  "user2": {
+    "email": "user2@example.com",
+    "password": "password456"
+  },
+  "user3": {
+    "email": "u1@email.com",
+    "password": "12341234"
+  }
+}
